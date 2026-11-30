@@ -19,7 +19,7 @@ public class AbyssalBrainEntity extends HostileEntity {
         super(entityType, world);
     }
 
-    public static DefaultAttributeContainer.Builder createBrainAttributes() {
+    public static DefaultAttributeContainer.Builder createAttributes() {
         return HostileEntity.createHostileAttributes()
                 .add(EntityAttributes.MAX_HEALTH, 14.0)
                 .add(EntityAttributes.MOVEMENT_SPEED, 0.38)

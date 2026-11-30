@@ -114,15 +114,15 @@ public class OrganicMobModel<T extends LivingEntityRenderState> extends EntityMo
         for (ModelPart p : animRight) p.pitch = -swing - idle;
 
         if (headPart != null) {
-            headPart.yaw = state.relativeHeadYaw * 0.017453292f;
+            headPart.yaw = state.yawDegrees * 0.017453292f;
             headPart.pitch = state.pitch * 0.017453292f;
         }
 
-        // Animación de ataque del Warden al levantar brazos
-        if (variant == 0 && armL != null && armR != null && state.handSwingProgress > 0.0f) {
-            float atk = MathHelper.sin(state.handSwingProgress * (float) Math.PI);
-            armL.pitch = -2.2f * atk;
-            armR.pitch = -2.2f * atk;
+        // Brazos del Warden agresivos al avanzar
+        if (variant == 0 && armL != null && armR != null && state.limbAmplitudeMultiplier > 0.1f) {
+            float lunge = MathHelper.sin(state.age * 0.35f) * 0.55f * state.limbAmplitudeMultiplier;
+            armL.pitch = -0.85f + lunge;
+            armR.pitch = -0.85f - lunge;
         }
 
         for (int i = 0; i < pulseParts.size(); i++) {

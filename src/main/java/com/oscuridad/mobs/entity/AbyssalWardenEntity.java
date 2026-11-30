@@ -24,7 +24,7 @@ public class AbyssalWardenEntity extends WardenEntity {
         this.setNoGravity(false);
     }
 
-    public static DefaultAttributeContainer.Builder createAbyssalAttributes() {
+    public static DefaultAttributeContainer.Builder createAttributes() {
         return HostileEntity.createHostileAttributes()
                 .add(EntityAttributes.MAX_HEALTH, 500.0)
                 .add(EntityAttributes.MOVEMENT_SPEED, 0.34)
