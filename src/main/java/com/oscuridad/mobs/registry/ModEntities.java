@@ -32,7 +32,11 @@ public class ModEntities {
     public static final EntityType<BoneCarapaceEntity> BONE_CARAPACE = register("bone_carapace",
             EntityType.Builder.create(BoneCarapaceEntity::new, SpawnGroup.MONSTER).dimensions(0.9f, 0.7f));
 
-    public static void registerAll() {
+    public static final EntityType<WatcherBeamEntity> WATCHER_BEAM = register("watcher_beam",
+            EntityType.Builder.<WatcherBeamEntity>create(WatcherBeamEntity::new, SpawnGroup.MISC)
+                    .dimensions(0.35f, 0.35f).maxTrackingRange(4).trackingTickInterval(10));
+
+    public static void init() {
         FabricDefaultAttributeRegistry.register(SONIC_LARVA, SonicLarvaEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(ARTERY, ArteryEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(ABYSSAL_BRAIN, AbyssalBrainEntity.createAttributes());
