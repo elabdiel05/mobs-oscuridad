@@ -39,12 +39,12 @@ public class MobsOscuridadClient implements ClientModInitializer {
         EntityModelLayerRegistry.registerModelLayer(WATCHER_LAYER, () -> OrganicMobModel.createTexturedModelData(4));
         EntityModelLayerRegistry.registerModelLayer(CARAPACE_LAYER, () -> OrganicMobModel.createTexturedModelData(5));
 
-        EntityRendererRegistry.register(ModEntities.ABYSSAL_WARDEN, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(WARDEN_LAYER)), "abyssal_warden.png", 0.7f));
-        EntityRendererRegistry.register(ModEntities.SONIC_LARVA, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(LARVA_LAYER)), "sonic_larva.png", 0.3f));
-        EntityRendererRegistry.register(ModEntities.ARTERY, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(ARTERY_LAYER)), "artery.png", 0.35f));
-        EntityRendererRegistry.register(ModEntities.ABYSSAL_BRAIN, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(BRAIN_LAYER)), "abyssal_brain.png", 0.4f));
-        EntityRendererRegistry.register(ModEntities.ABYSSAL_WATCHER, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(WATCHER_LAYER)), "abyssal_watcher.png", 0.45f));
-        EntityRendererRegistry.register(ModEntities.BONE_CARAPACE, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(CARAPACE_LAYER)), "bone_carapace.png", 0.5f));
+        EntityRendererRegistry.register(ModEntities.ABYSSAL_WARDEN, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(WARDEN_LAYER), 0), "abyssal_warden.png", 0.7f));
+        EntityRendererRegistry.register(ModEntities.SONIC_LARVA, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(LARVA_LAYER), 1), "sonic_larva.png", 0.3f));
+        EntityRendererRegistry.register(ModEntities.ARTERY, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(ARTERY_LAYER), 2), "artery.png", 0.35f));
+        EntityRendererRegistry.register(ModEntities.ABYSSAL_BRAIN, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(BRAIN_LAYER), 3), "abyssal_brain.png", 0.4f));
+        EntityRendererRegistry.register(ModEntities.ABYSSAL_WATCHER, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(WATCHER_LAYER), 4), "abyssal_watcher.png", 0.45f));
+        EntityRendererRegistry.register(ModEntities.BONE_CARAPACE, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(CARAPACE_LAYER), 5), "bone_carapace.png", 0.5f));
         EntityRendererRegistry.register(ModEntities.WATCHER_BEAM, EmptyEntityRenderer::new);
 
         ClientPlayNetworking.registerGlobalReceiver(CarapaceSyncPayload.ID, (payload, context) -> {
