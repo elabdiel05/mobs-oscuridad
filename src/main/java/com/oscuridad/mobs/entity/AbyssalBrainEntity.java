@@ -78,7 +78,7 @@ public class AbyssalBrainEntity extends HostileEntity {
 
             // Asfixia si el jugador mete la cabeza en bloque sólido o agua, o quema si entra en lava
             BlockPos headPos = BlockPos.ofFloored(host.getX(), host.getEyeY() + 0.35, host.getZ());
-            boolean suffocating = sw.getBlockState(headPos).isSuffocating(sw, headPos) || host.isSubmergedInWater();
+            boolean suffocating = sw.getBlockState(headPos).shouldSuffocate(sw, headPos) || host.isSubmergedInWater();
             if (suffocating && this.age % 15 == 0) {
                 this.damage(sw, sw.getDamageSources().inWall(), 4.0f);
             }

@@ -84,7 +84,7 @@ public class BoneCarapaceEntity extends HostileEntity {
             Vec3d push = this.getPos().subtract(player.getPos()).normalize().multiply(0.9);
             this.addVelocity(push.x, 0.35, push.z);
             this.damage(sw, sw.getDamageSources().playerAttack(player), 8.0f);
-            this.playSound(SoundEvents.ENTITY_ITEM_BREAK.value(), 1.2f, 0.8f);
+            this.playSound(SoundEvents.ENTITY_ITEM_BREAK, 1.2f, 0.8f);
         }
     }
 

@@ -37,7 +37,6 @@ public class AbyssalWatcherEntity extends HostileEntity {
     @Override
     protected EntityNavigation createNavigation(World world) {
         BirdNavigation nav = new BirdNavigation(this, world);
-        nav.setCanOpenDoors(false);
         nav.setCanSwim(true);
         return nav;
     }

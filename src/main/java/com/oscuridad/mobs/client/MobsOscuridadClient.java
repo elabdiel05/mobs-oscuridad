@@ -14,7 +14,7 @@ import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
-import net.minecraft.client.render.entity.FlyingItemEntityRenderer;
+import net.minecraft.client.render.entity.EmptyEntityRenderer;
 import net.minecraft.client.render.entity.model.EntityModelLayer;
 import net.minecraft.text.Text;
 
@@ -45,7 +45,7 @@ public class MobsOscuridadClient implements ClientModInitializer {
         EntityRendererRegistry.register(ModEntities.ABYSSAL_BRAIN, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(BRAIN_LAYER)), "abyssal_brain.png", 0.4f));
         EntityRendererRegistry.register(ModEntities.ABYSSAL_WATCHER, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(WATCHER_LAYER)), "abyssal_watcher.png", 0.45f));
         EntityRendererRegistry.register(ModEntities.BONE_CARAPACE, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(CARAPACE_LAYER)), "bone_carapace.png", 0.5f));
-        EntityRendererRegistry.register(ModEntities.WATCHER_BEAM, FlyingItemEntityRenderer::new);
+        EntityRendererRegistry.register(ModEntities.WATCHER_BEAM, EmptyEntityRenderer::new);
 
         ClientPlayNetworking.registerGlobalReceiver(CarapaceSyncPayload.ID, (payload, context) -> {
             context.client().execute(() -> {

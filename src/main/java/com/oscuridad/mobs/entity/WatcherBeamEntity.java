@@ -19,7 +19,8 @@ public class WatcherBeamEntity extends ThrownEntity {
     }
 
     public WatcherBeamEntity(World world, LivingEntity owner) {
-        super(ModEntities.WATCHER_BEAM, owner, world);
+        super(ModEntities.WATCHER_BEAM, owner.getX(), owner.getEyeY() - 0.1, owner.getZ(), world);
+        this.setOwner(owner);
         this.setNoGravity(true);
     }
 
