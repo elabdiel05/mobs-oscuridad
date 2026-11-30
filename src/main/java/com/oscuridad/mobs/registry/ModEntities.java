@@ -1,6 +1,5 @@
 package com.oscuridad.mobs.registry;
 
-import com.oscuridad.mobs.MobsOscuridadMod;
 import com.oscuridad.mobs.entity.*;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.entity.EntityType;
@@ -13,7 +12,7 @@ import net.minecraft.util.Identifier;
 
 public class ModEntities {
     private static <T extends net.minecraft.entity.Entity> EntityType<T> register(String name, EntityType.Builder<T> builder) {
-        Identifier id = Identifier.of(MobsOscuridadMod.MOD_ID, name);
+        Identifier id = Identifier.of("mobs-oscuridad", name);
         RegistryKey<EntityType<?>> key = RegistryKey.of(RegistryKeys.ENTITY_TYPE, id);
         return Registry.register(Registries.ENTITY_TYPE, key, builder.build(key));
     }
