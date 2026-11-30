@@ -47,7 +47,7 @@ public class AbyssalBrainEntity extends HostileEntity {
         this.getNavigation().stop();
     }
 
-    private void detach() {
+    private void releaseHost() {
         this.attachedHost = null;
         this.setNoGravity(false);
     }
@@ -64,7 +64,7 @@ public class AbyssalBrainEntity extends HostileEntity {
                 if (!this.attachedHost.isAlive() || this.attachedHost.isRemoved()
                         || (this.attachedHost instanceof PlayerEntity pl && (pl.isCreative() || pl.isSpectator()))
                         || this.attachedHost.getWorld() != this.getWorld()) {
-                    this.detach();
+                    this.releaseHost();
                     return;
                 }
 
@@ -127,7 +127,7 @@ public class AbyssalBrainEntity extends HostileEntity {
 
     @Override
     public void onRemoved() {
-        this.detach();
+        this.releaseHost();
         super.onRemoved();
     }
 }
