@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "mobs-oscuridad:coagulated_blood_block",
+    "mobs-oscuridad:lung_block",
+    "mobs-oscuridad:organic_tissue_block"
+  ]
+}

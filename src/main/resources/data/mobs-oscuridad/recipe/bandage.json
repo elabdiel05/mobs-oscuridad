@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PWP"
+  ],
+  "key": {
+    "P": "minecraft:paper",
+    "W": "minecraft:white_wool"
+  },
+  "result": {
+    "id": "mobs-oscuridad:bandage",
+    "count": 2
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "mobs-oscuridad:block/organic_tissue_block"
+  }
+}

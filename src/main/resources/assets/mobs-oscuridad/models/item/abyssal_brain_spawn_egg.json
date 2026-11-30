@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mobs-oscuridad:item/abyssal_brain_spawn_egg"
+  }
+}

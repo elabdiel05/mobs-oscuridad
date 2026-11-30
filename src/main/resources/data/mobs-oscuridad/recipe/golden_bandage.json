@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " N ",
+    "NBN",
+    " N "
+  ],
+  "key": {
+    "N": "minecraft:gold_nugget",
+    "B": "mobs-oscuridad:bandage"
+  },
+  "result": {
+    "id": "mobs-oscuridad:golden_bandage",
+    "count": 1
+  }
+}

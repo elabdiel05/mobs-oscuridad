@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "mobs-oscuridad",
+  "version": "${version}",
+  "name": "Mobs de la Oscuridad",
+  "description": "Criaturas de terror organico, parasitos craneales y bloques vivos.",
+  "authors": [
+    "Abdiel"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.oscuridad.mobs.MobsOscuridad"
+    ],
+    "client": [
+      "com.oscuridad.mobs.client.MobsOscuridadClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
