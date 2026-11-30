@@ -19,7 +19,6 @@ import net.minecraft.client.render.entity.model.EntityModelLayer;
 import net.minecraft.text.Text;
 
 public class MobsOscuridadClient implements ClientModInitializer {
-    public static final EntityModelLayer WARDEN_LAYER = new EntityModelLayer(MobsOscuridad.id("abyssal_warden"), "main");
     public static final EntityModelLayer LARVA_LAYER = new EntityModelLayer(MobsOscuridad.id("sonic_larva"), "main");
     public static final EntityModelLayer ARTERY_LAYER = new EntityModelLayer(MobsOscuridad.id("artery"), "main");
     public static final EntityModelLayer BRAIN_LAYER = new EntityModelLayer(MobsOscuridad.id("abyssal_brain"), "main");
@@ -32,14 +31,12 @@ public class MobsOscuridadClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        EntityModelLayerRegistry.registerModelLayer(WARDEN_LAYER, () -> OrganicMobModel.createTexturedModelData(0));
         EntityModelLayerRegistry.registerModelLayer(LARVA_LAYER, () -> OrganicMobModel.createTexturedModelData(1));
         EntityModelLayerRegistry.registerModelLayer(ARTERY_LAYER, () -> OrganicMobModel.createTexturedModelData(2));
         EntityModelLayerRegistry.registerModelLayer(BRAIN_LAYER, () -> OrganicMobModel.createTexturedModelData(3));
         EntityModelLayerRegistry.registerModelLayer(WATCHER_LAYER, () -> OrganicMobModel.createTexturedModelData(4));
         EntityModelLayerRegistry.registerModelLayer(CARAPACE_LAYER, () -> OrganicMobModel.createTexturedModelData(5));
 
-        EntityRendererRegistry.register(ModEntities.ABYSSAL_WARDEN, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(WARDEN_LAYER), 0), "abyssal_warden.png", 0.7f));
         EntityRendererRegistry.register(ModEntities.SONIC_LARVA, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(LARVA_LAYER), 1), "sonic_larva.png", 0.3f));
         EntityRendererRegistry.register(ModEntities.ARTERY, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(ARTERY_LAYER), 2), "artery.png", 0.35f));
         EntityRendererRegistry.register(ModEntities.ABYSSAL_BRAIN, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.getPart(BRAIN_LAYER), 3), "abyssal_brain.png", 0.4f));

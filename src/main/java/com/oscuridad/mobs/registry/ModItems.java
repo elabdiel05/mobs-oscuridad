@@ -24,7 +24,6 @@ public final class ModItems {
     public static final Item LUNG_ITEM = register("lung_item", Item::new);
     public static final Item ORGANIC_TISSUE_ITEM = register("organic_tissue_item", Item::new);
 
-    public static Item ABYSSAL_WARDEN_SPAWN_EGG;
     public static Item SONIC_LARVA_SPAWN_EGG;
     public static Item ARTERY_SPAWN_EGG;
     public static Item ABYSSAL_BRAIN_SPAWN_EGG;
@@ -41,7 +40,6 @@ public final class ModItems {
     }
 
     public static void registerSpawnEggs() {
-        ABYSSAL_WARDEN_SPAWN_EGG = register("abyssal_warden_spawn_egg", s -> new SpawnEggItem(ModEntities.ABYSSAL_WARDEN, s));
         SONIC_LARVA_SPAWN_EGG = register("sonic_larva_spawn_egg", s -> new SpawnEggItem(ModEntities.SONIC_LARVA, s));
         ARTERY_SPAWN_EGG = register("artery_spawn_egg", s -> new SpawnEggItem(ModEntities.ARTERY, s));
         ABYSSAL_BRAIN_SPAWN_EGG = register("abyssal_brain_spawn_egg", s -> new SpawnEggItem(ModEntities.ABYSSAL_BRAIN, s));
