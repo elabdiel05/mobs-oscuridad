@@ -41,7 +41,7 @@ public class ArteryEntity extends HostileEntity {
     public boolean tryAttack(ServerWorld world, Entity target) {
         boolean hit = super.tryAttack(world, target);
         if (hit && target instanceof LivingEntity living) {
-            living.addStatusEffect(new StatusEffectInstance(ModEffects.BLEEDING, 400, 0));
+            living.addStatusEffect(new StatusEffectInstance(ModEffects.BLEEDING, -1, 0));
             this.playSound(SoundEvents.BLOCK_HONEY_BLOCK_SLIDE, 1.1f, 0.7f);
         }
         return hit;
