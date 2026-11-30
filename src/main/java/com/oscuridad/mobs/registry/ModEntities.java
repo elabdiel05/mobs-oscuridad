@@ -1,4 +1,4 @@
-﻿package com.oscuridad.mobs.registry;
+package com.oscuridad.mobs.registry;
 import com.oscuridad.mobs.entity.*;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.entity.*;

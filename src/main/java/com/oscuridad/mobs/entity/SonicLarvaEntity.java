@@ -1,4 +1,4 @@
-﻿package com.oscuridad.mobs.entity;
+package com.oscuridad.mobs.entity;
 import net.minecraft.entity.*;
 import net.minecraft.entity.ai.goal.*;
 import net.minecraft.entity.attribute.*;
