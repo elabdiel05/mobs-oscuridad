@@ -47,5 +47,5 @@ public final class ModItems {
         BONE_CARAPACE_SPAWN_EGG = register("bone_carapace_spawn_egg", s -> new SpawnEggItem(ModEntities.BONE_CARAPACE, s));
     }
 
-    public static void init() {}
+    public static void init() { registerSpawnEggs(); }
 }
